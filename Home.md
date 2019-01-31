@@ -1,1 +1,1 @@
-(Smoola Documentation)[https://github.com/gsoosk/SmoolaCompiler/wiki/Smoola-Documentation]
+* [Smoola Documentation](https://github.com/gsoosk/SmoolaCompiler/wiki/Smoola-Documentation)
