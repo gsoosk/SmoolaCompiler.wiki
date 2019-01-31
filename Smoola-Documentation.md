@@ -67,17 +67,17 @@ All Classes, Variables and Methods name should follow these rules :
 * Doesn't similar to `reserved words`
 
 `reserved words` are : 
-||||||
-|--|--|--|--|--|
+
+
 |  boolean| string | int |class|def|
-|then|if|writeln|extends|var
-|this|false|true|while|else
-|new|return
-|||||||
+|--|--|--|--|--|
+|then|if|writeln|extends|var|
+|this|false|true|while|else|
+|new|return||||
+
 * Name of every class is unique .
 * Name of every method in one class, is unique. ( In fact this language  does'nt support `MethodOverloading`)
 * Name of every variable in one scope is unique. This language powered by `static scpoing`.
 
 ### Class And Method
-
 
