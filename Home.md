@@ -1,1 +1,1 @@
-Welcome to the SmoolaCompiler wiki!
+(Smoola Documentation)[https://github.com/gsoosk/SmoolaCompiler/wiki/Smoola-Documentation]
