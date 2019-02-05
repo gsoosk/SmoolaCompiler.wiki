@@ -1,6 +1,4 @@
 
-# Smoola Documentation
-
 Smoola is an object orientend language like `Java`. 
 
 There is a main class in this language which has a `main` method. This method executes at first.
@@ -18,8 +16,8 @@ A program in Smoola language contains these parts :
 
 A simple Smoola program be like this : 
 ```
-class​ ​Test​{
-    def ​main​(): ​int​{
+class Test{
+    def main(): int{
         writeln((​new​ BabyTest()).testMethod(​1​,​2​));
         ​return​ 0;
     }
@@ -48,7 +46,7 @@ class​ ​BabyTest​{
 ### Syntactic Rules
 
 * This language is case sensetive.
-* `tab` and `space` doesn't  change output of program.
+* `tab` and `space` doesn't change​ the ​output of the ​program.
 
 ### Comment
 Comment in this language implement by `#` character. like python.
@@ -72,9 +70,9 @@ All Classes, Variables and Methods name should follow these rules :
 ||||||
 |--|--|--|--|--|
 |  boolean| string | int |class|def|
-|then|if|writeln|extends|var
-|this|false|true|while|else
-|new|return
+|then|if|writeln|extends|var|
+|this|false|true|while|else|
+|new|return| |||
 |||||||
 * Name of every class is unique .
 * Name of every method in one class, is unique. ( In fact this language  does'nt support `MethodOverloading`)
@@ -85,10 +83,10 @@ All Classes, Variables and Methods name should follow these rules :
 * Main Class has only one main method.
 	* Main method has no input argument.
 	* Main method returns an int.
-	* There is no variable initialization in main method.
-* Main Class is first class in program.
-* Main Class doesn't extends other class.
-* Each Class can extends only one other class using `extends` keyword and using its parrent methods and fields.
+	* There is no variable initialization in the ma​in method.
+* Main Class is first class in the program.
+* Main Class doesn't extend​ other class.
+* Each Class can extend​ only one other class using `extends` keyword and using its parrent methods and fields.
 
 ---
 
