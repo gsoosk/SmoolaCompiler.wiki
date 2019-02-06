@@ -1,4 +1,5 @@
 
+
 Smoola is an object orientend language like `Java`. 
 
 There is a main class in this language which has a `main` method. This method executes at first.
@@ -67,13 +68,14 @@ All Classes, Variables and Methods name should follow these rules :
 * Doesn't similar to `reserved words`
 
 `reserved words` are : 
+
 ||||||
 |--|--|--|--|--|
 |  boolean| string | int |class|def|
 |then|if|writeln|extends|var|
 |this|false|true|while|else|
 |new|return| |||
-|||||||
+
 * Name of every class is unique .
 * Name of every method in one class, is unique. ( In fact this language  does'nt support `MethodOverloading`)
 * Name of every variable in one scope is unique. This language powered by `static scpoing`.
@@ -160,8 +162,10 @@ var​ identifier: ​type​;
 ---
 
 If there was no default value all variables seted to these default values :
-|int |0  |
+
+|||
 |--|--|
+|int |0  |
 |  boolean | false  |
 |string |""|
 
@@ -181,11 +185,32 @@ There is 4 types of operators in Smoola.
 #### Calculating Operators
 All of these operators used on numbers. 
 If we assume `A=20` and `B=10` we have something like this : 
+
 |Example	  |Description  |Associative | Operator|
 |--|--|--|--|
 | `A + B = 30` | Add |Left | `+`| 
 | `A - B = 10` | Sub |Left | `-`| 
 | `A * B = 200` | Mult |Left | `-`| 
+|`A/B = 2`   `B/A = 0`|Div| Left|`/`|
+|`-A=-20`|Minus| Right|`-`|
 
+#### Comparison Operators
+These operators compare two value and their output is `true` or `false`
 
+|Example	  |Description  |Associative | Operator|
+|--|--|--|--|
+|`(A == B) = false`|Equal|Left|`==`|
+|`(A <> B) = true`|Not Equal|Left|`<>`|
+|`(A < B) = false`|Less Than|Left|`<`|
+|`(A > B) = true`|Greater Than|Left|`>`|
 
+#### Logical Operators
+Logical operators just can applied on `Boolean` values.
+
+|Example	  |Description  |Associative | Operator|
+|--|--|--|--|
+|`(A && B) = false`|Logical And|Left |`&&`|
+|`(A \|\| B) = true` |Logical Or |Left |`\|\|`|
+|`(!A) = false`    |Logical Not|Right|`!` |
+
+#### Assign Operator
